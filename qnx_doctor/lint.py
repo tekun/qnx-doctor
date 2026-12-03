@@ -202,7 +202,7 @@ def format_sarif(findings: list[Finding]) -> str:
     return json.dumps({
         "$schema": "https://json.schemastore.org/sarif-2.1.0.json", "version": "2.1.0",
         "runs": [{"tool": {"driver": {"name": "qnx-doctor", "version": __version__,
-                                      "informationUri": "https://github.com/", "rules": rules}},
+                                      "informationUri": "https://github.com/tekun/qnx-doctor", "rules": rules}},
                   "results": results}]}, indent=2)
 
 
