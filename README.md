@@ -73,6 +73,8 @@ examples/legacy71/irq_driver.c:40:9: warning: [QD302 heavy-work-in-ist] printf()
 a resource manager and a Makefile) that produces 26 findings. `examples/ported80` is the same code
 after `qnx-doctor fix` plus the manual fixes from the report. It has 0 findings and builds with `qcc`.
 
+**Tutorial:** [Porting a QNX 7.1 message-passing server and ISR driver to QNX 8.0](docs/codelab-porting-7to8.md) walks through this port step by step.
+
 ## Use it from Claude / Cursor (MCP)
 
 ```sh
