@@ -1,0 +1,17 @@
+qcc -Vgcc_ntox86_64 -O2 -Wall -c -o irq_driver.o irq_driver.c
+irq_driver.c: In function 'main':
+irq_driver.c:36:10: error: implicit declaration of function 'InterruptAttach'; did you mean 'InterruptAttachEvent'? [-Wimplicit-function-declaration]
+   36 |     id = InterruptAttach(UART_IRQ, uart_isr, NULL, 0, _NTO_INTR_FLAGS_TRK_MSK);
+      |          ^~~~~~~~~~~~~~~
+irq_driver.c:36:55: error: '_NTO_INTR_FLAGS_TRK_MSK' undeclared (first use in this function)
+sensor_server.c:41:5: error: implicit declaration of function 'itoa' [-Wimplicit-function-declaration]
+sensor_client.c:32:5: error: implicit declaration of function 'napms' [-Wimplicit-function-declaration]
+q++ -Vgcc_ntox86_64_cxx -std=c++17 -c -o can.o can.cpp
+can.cpp:12:10: error: 'auto_ptr' is not a member of 'std'
+qcc -Vgcc_ntox86_64 -o telemetry telemetry.o -lmq
+/home/dev/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: cannot find -lmq: No such file or directory
+/home/dev/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: telemetry.o: in function `send_report':
+telemetry.c:(.text+0x5c): undefined reference to `socket'
+telemetry.c:(.text+0x91): undefined reference to `inotify_init'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:9: telemetry] Error 1

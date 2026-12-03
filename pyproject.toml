@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-doctor"
+version = "0.1.0"
+description = "QNX SDP 8.0 migration linter, message-passing/IST checker, runtime triage (pidin, slog2, qcc) and MCP server for AI coding agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["qnx", "qnx8", "rtos", "linter", "mcp", "embedded", "migration"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Embedded Systems",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "pycparser>=2.21"]
+mcp-sdk = ["mcp<2"]
+
+[project.scripts]
+qnx-doctor = "qnx_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["qnx_doctor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

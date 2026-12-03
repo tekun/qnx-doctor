@@ -1,0 +1,3 @@
+Dec 21 21:12:00.029   server_monitor.4104   events*       1           0                   SLOG2_INFO  200 pulses in private pulse pool
+Dec 21 21:12:01.029   server_monitor.4104   events        1           0                   SLOG2_ERROR  pulse pool exhausted
+4511797920.029   nav_server.5001   main*       7   2   Route request timed out after 500 ms

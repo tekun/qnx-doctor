@@ -1,0 +1,9 @@
+     pid tid name                         prio STATE       Blocked
+       1   1 /proc/boot/procnto-smp-instr   0f READY
+       1   3 /proc/boot/procnto-smp-instr 255i INTR
+   16387   1 proc/boot/slogger2            10r RECEIVE     1
+   20482   1 proc/boot/pipe                10r RECEIVE     1
+   20482   2 proc/boot/pipe                10r RECEIVE     1
+   36870   1 usr/bin/sensor_server         10r RECEIVE     1
+   36871   1 usr/bin/sensor_client         10r REPLY       36870
+   36872   1 proc/boot/ksh                 10r SIGSUSPEND

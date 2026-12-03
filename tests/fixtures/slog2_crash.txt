@@ -1,0 +1,13 @@
+Jan 01 00:00:01.002          procnto.1                 kernel*      0  QNX OS 8.0.0 (x86_64) booting
+Jan 01 00:00:01.120         slogger2.4099              slogger2*    0  slogger2 started
+Jan 01 00:00:02.311    sensor_server.45070             default*     0  sensor_server listening on /dev/name/local/sensor
+Jan 01 00:00:02.415    sensor_client.45071             default*     0  name_open(sensor) failed: No such file or directory
+Jan 01 00:00:03.415    sensor_client.45071             default      0  name_open(sensor) failed: No such file or directory
+Jan 01 00:00:04.002       uart_drv.45072               default*     0  InterruptAttach failed: Function not implemented
+Jan 01 00:00:04.010       uart_drv.45072               default      0  mmap_device_memory failed: Operation not permitted
+Jan 01 00:00:05.777          procnto.1                 kernel       0  Process 45070 (sensor_server) terminated SIGSEGV code=1 fltno=11 ip=0000000000401a2b(/usr/bin/sensor_server@format_value+0x1b) mapaddr=0000000000001a2b. ref=0000000000000000
+Jan 01 00:00:06.100      hmi_app.45073                 ui*          0  ldd:FATAL: Could not load library libscreen_legacy.so.1
+Jan 01 00:00:07.500      can_logger.45074              events*      0  write to /log/can.bin failed: No space left on device
+Jan 01 00:00:08.500      can_logger.45074              events       0  write to /log/can.bin failed: No space left on device
+Jan 01 00:00:09.500      can_logger.45074              events       0  write to /log/can.bin failed: No space left on device
+Jan 01 00:00:10.000   server_monitor.4104              events*      0  200 pulses in private pulse pool

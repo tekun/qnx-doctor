@@ -1,0 +1,21 @@
+# Copy to .github/workflows/qnx-doctor.yml in a QNX project: findings appear as
+# GitHub code-scanning alerts on pull requests (SARIF), with links to the QNX 8.0 docs.
+name: qnx-doctor
+on: [push, pull_request]
+permissions:
+  contents: read
+  security-events: write
+jobs:
+  qnx-doctor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install qnx-doctor   # or: pip install git+https://github.com/<you>/qnx-doctor
+      - run: qnx-doctor lint . -f sarif -o qnx-doctor.sarif --fail-on never
+      - uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: qnx-doctor.sarif
+      - run: qnx-doctor lint . --fail-on error
